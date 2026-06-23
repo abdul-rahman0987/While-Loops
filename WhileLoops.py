@@ -1,0 +1,11 @@
+n = int(input("Enter the value of terms: "))
+
+sum = 0 #initialize
+
+i = 1 #initialise
+
+while i <= n:
+    sum = sum +i
+    i = i +1
+
+    print("\nSum = ", sum)
